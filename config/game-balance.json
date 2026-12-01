@@ -1,0 +1,257 @@
+{
+  "_units": {
+    "speed": "pixels/second",
+    "time": "milliseconds（欄位名稱以 Ms 結尾）；spawn 的 batAt/archerAt/ringWaveAt/bossAt/rampSeconds 為 seconds",
+    "damage": "扣除的生命值",
+    "chance": "0~1",
+    "perLevel": "每級增加量（speed/magnet/cooldown 為比例）",
+    "note": "關卡相關數值（存活時間、生成速度、敵人倍率、Boss）在 config/stages.json"
+  },
+  "player": {
+    "maxHp": 100,
+    "speed": 150,
+    "invulnMs": 650,
+    "pickupRadius": 90,
+    "magnetSpeed": 380,
+    "regenPerSec": 0
+  },
+  "xp": {
+    "base": 6,
+    "linear": 4,
+    "quadratic": 0.55
+  },
+  "gems": {
+    "small": 1,
+    "medium": 3,
+    "large": 10
+  },
+  "enemies": {
+    "ghoul": {
+      "hp": 14,
+      "speed": 46,
+      "damage": 10,
+      "radius": 12,
+      "xp": 1,
+      "score": 10,
+      "knockback": 90
+    },
+    "bat": {
+      "hp": 6,
+      "speed": 108,
+      "damage": 6,
+      "radius": 9,
+      "xp": 1,
+      "score": 8,
+      "weaveAmp": 0.9,
+      "weaveFreq": 5,
+      "knockback": 140
+    },
+    "archer": {
+      "hp": 20,
+      "speed": 62,
+      "damage": 8,
+      "radius": 11,
+      "xp": 3,
+      "score": 20,
+      "keepDist": 230,
+      "fireMs": 2300,
+      "arrowSpeed": 210,
+      "arrowDamage": 9,
+      "knockback": 80
+    },
+    "hpGrowthPerMin": 0.28
+  },
+  "spawn": {
+    "maxEnemies": 240,
+    "bossSpawnFactor": 0.3
+  },
+  "weapons": {
+    "fire": {
+      "speed": 330,
+      "burnDps": 4,
+      "burnMs": 3000,
+      "levels": [
+        {
+          "damage": 10,
+          "count": 1,
+          "cooldown": 1000,
+          "splash": 0
+        },
+        {
+          "damage": 13,
+          "count": 1,
+          "cooldown": 950,
+          "splash": 0
+        },
+        {
+          "damage": 13,
+          "count": 2,
+          "cooldown": 950,
+          "splash": 0
+        },
+        {
+          "damage": 15,
+          "count": 2,
+          "cooldown": 900,
+          "splash": 48
+        },
+        {
+          "damage": 19,
+          "count": 3,
+          "cooldown": 850,
+          "splash": 56
+        }
+      ]
+    },
+    "ice": {
+      "speed": 400,
+      "slow": 0.45,
+      "slowMs": 2200,
+      "spread": 0.22,
+      "levels": [
+        {
+          "damage": 8,
+          "count": 3,
+          "cooldown": 1400,
+          "pierce": 2
+        },
+        {
+          "damage": 11,
+          "count": 3,
+          "cooldown": 1350,
+          "pierce": 2
+        },
+        {
+          "damage": 11,
+          "count": 5,
+          "cooldown": 1300,
+          "pierce": 3
+        },
+        {
+          "damage": 13,
+          "count": 5,
+          "cooldown": 1250,
+          "pierce": 5
+        },
+        {
+          "damage": 16,
+          "count": 6,
+          "cooldown": 1100,
+          "pierce": 6
+        }
+      ]
+    },
+    "lightning": {
+      "range": 300,
+      "bounceRange": 150,
+      "shockMs": 2600,
+      "levels": [
+        {
+          "damage": 14,
+          "bounces": 2,
+          "strikes": 1,
+          "cooldown": 1800
+        },
+        {
+          "damage": 16,
+          "bounces": 3,
+          "strikes": 1,
+          "cooldown": 1700
+        },
+        {
+          "damage": 21,
+          "bounces": 3,
+          "strikes": 1,
+          "cooldown": 1600
+        },
+        {
+          "damage": 22,
+          "bounces": 4,
+          "strikes": 2,
+          "cooldown": 1400
+        },
+        {
+          "damage": 26,
+          "bounces": 5,
+          "strikes": 2,
+          "cooldown": 1250
+        }
+      ]
+    },
+    "holy": {
+      "hitCooldownMs": 450,
+      "healDropChance": 0.07,
+      "rotSpeed": 3.2,
+      "levels": [
+        {
+          "damage": 7,
+          "orbs": 2,
+          "radius": 68
+        },
+        {
+          "damage": 8,
+          "orbs": 3,
+          "radius": 72
+        },
+        {
+          "damage": 11,
+          "orbs": 3,
+          "radius": 78
+        },
+        {
+          "damage": 12,
+          "orbs": 4,
+          "radius": 90
+        },
+        {
+          "damage": 15,
+          "orbs": 5,
+          "radius": 96
+        }
+      ]
+    }
+  },
+  "resonance": {
+    "steam": {
+      "radius": 78,
+      "damage": 24
+    },
+    "shatter": {
+      "multiplier": 2,
+      "radius": 46,
+      "damage": 10
+    },
+    "overload": {
+      "radius": 95,
+      "damage": 12
+    }
+  },
+  "passives": {
+    "speed": {
+      "perLevel": 0.1,
+      "max": 5
+    },
+    "maxHp": {
+      "perLevel": 20,
+      "max": 5
+    },
+    "magnet": {
+      "perLevel": 0.3,
+      "max": 5
+    },
+    "cooldown": {
+      "perLevel": 0.08,
+      "max": 5
+    },
+    "regen": {
+      "perLevel": 0.6,
+      "max": 5
+    }
+  },
+  "heart": {
+    "heal": 25
+  },
+  "score": {
+    "perSecond": 2
+  }
+}

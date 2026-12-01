@@ -1,0 +1,573 @@
+{
+  "_format": "《墓光》專案自訂特效清單。pixelfxOptions 為 pixelfx 實際支援的參數（palette、accent、height），其餘欄位為專案自訂。renderFps＝匯出時的取樣幅率，fps＝遊戲內播放速度。",
+  "code": [
+    {
+      "id": "status_tint",
+      "category": "status",
+      "generator": "phaser-tint",
+      "description": "燃燒橘、冰凍青、感電黃的敵人染色",
+      "trigger": "敵人帶有元素狀態",
+      "status": "done"
+    },
+    {
+      "id": "hit_flash",
+      "category": "hit",
+      "generator": "phaser-tint",
+      "description": "受擊時 70ms 全白閃爍",
+      "trigger": "敵人受到傷害",
+      "status": "done"
+    },
+    {
+      "id": "damage_number",
+      "category": "ui",
+      "generator": "phaser-text",
+      "description": "彈出的傷害數字，共鳴與倍傷用大字",
+      "trigger": "造成傷害",
+      "status": "done"
+    },
+    {
+      "id": "bolt_line",
+      "category": "skill",
+      "generator": "phaser-graphics",
+      "description": "鋸齒狀閃電折線，160ms 淡出",
+      "trigger": "連鎖閃電彈跳",
+      "status": "done"
+    },
+    {
+      "id": "ring",
+      "category": "resonance",
+      "generator": "phaser-graphics",
+      "description": "擴散圓環標示共鳴與爆炸範圍",
+      "trigger": "共鳴、火球爆炸、Boss 重擊",
+      "status": "done"
+    },
+    {
+      "id": "particles",
+      "category": "death",
+      "generator": "phaser-particles",
+      "description": "方塊粒子爆散（特效池滿時的備用）",
+      "trigger": "敵人死亡、Boss 擊敗",
+      "status": "done"
+    },
+    {
+      "id": "boss_telegraph",
+      "category": "boss",
+      "generator": "phaser-graphics",
+      "description": "紅色預警圈由內向外填滿",
+      "trigger": "Boss 重擊與巨石落點",
+      "status": "done"
+    },
+    {
+      "id": "shockwave",
+      "category": "boss",
+      "generator": "phaser-graphics",
+      "description": "帶缺口的擴散震波環",
+      "trigger": "Boss 第二階段重擊",
+      "status": "done"
+    },
+    {
+      "id": "player_hurt",
+      "category": "feedback",
+      "generator": "phaser-camera",
+      "description": "鏡頭震動、紅色閃屏、玩家閃爍無敵",
+      "trigger": "玩家受傷",
+      "status": "done"
+    },
+    {
+      "id": "hit_stop",
+      "category": "feedback",
+      "generator": "phaser-physics-pause",
+      "description": "Boss 進入第二階段時暫停 220ms",
+      "trigger": "Boss 暴怒",
+      "status": "done"
+    }
+  ],
+  "items": [
+    {
+      "id": "fx_fire_hit",
+      "category": "hit",
+      "description": "火花十字閃光與飛散火星",
+      "generator": "pixelfx",
+      "effect": "impacts/hit-spark",
+      "prompt": "pixelfx impacts/hit-spark，重新配色",
+      "colors": [
+        "#1f0b10",
+        "#4a1118",
+        "#8c1d1c",
+        "#cc3a1a",
+        "#f2701f",
+        "#ffae35",
+        "#ffe27a",
+        "#fff8d6"
+      ],
+      "accent": null,
+      "frameWidth": 136,
+      "frameHeight": 80,
+      "frames": 11,
+      "fps": 30,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "0.37s",
+      "transparent": true,
+      "anchor": "pivot 44,64",
+      "trigger": "火球命中敵人",
+      "blendMode": "NORMAL",
+      "displayScale": 0.6,
+      "output": "public/assets/vfx/fire_hit.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#1f0b10",
+          "#4a1118",
+          "#8c1d1c",
+          "#cc3a1a",
+          "#f2701f",
+          "#ffae35",
+          "#ffe27a",
+          "#fff8d6"
+        ],
+        "height": 4
+      }
+    },
+    {
+      "id": "fx_lightning",
+      "category": "skill",
+      "description": "電弧打入、爆出細小鋸齒電光",
+      "generator": "pixelfx",
+      "effect": "lightning/zap-hit",
+      "prompt": "pixelfx lightning/zap-hit，重新配色",
+      "colors": [
+        "#24160a",
+        "#5e3a0c",
+        "#a8680f",
+        "#e8a218",
+        "#ffd23c",
+        "#fff08a",
+        "#ffffff"
+      ],
+      "accent": null,
+      "frameWidth": 144,
+      "frameHeight": 112,
+      "frames": 19,
+      "fps": 30,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "0.63s",
+      "transparent": true,
+      "anchor": "pivot 76,56",
+      "trigger": "連鎖閃電擊中每個目標",
+      "blendMode": "ADD",
+      "displayScale": 0.8,
+      "output": "public/assets/vfx/lightning.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#24160a",
+          "#5e3a0c",
+          "#a8680f",
+          "#e8a218",
+          "#ffd23c",
+          "#fff08a",
+          "#ffffff"
+        ]
+      }
+    },
+    {
+      "id": "fx_steam",
+      "category": "resonance",
+      "description": "白色蒸氣球爆開、擴散圓環",
+      "generator": "pixelfx",
+      "effect": "explosions/plasma-explosion",
+      "prompt": "pixelfx explosions/plasma-explosion，重新配色",
+      "colors": [
+        "#1a2030",
+        "#3a4660",
+        "#6a7a96",
+        "#a6b6cc",
+        "#d6e2ee",
+        "#f2f8ff",
+        "#ffffff"
+      ],
+      "accent": [
+        "#2a3240",
+        "#6a7a90",
+        "#b8c8d8",
+        "#e8f0f8",
+        "#ffffff"
+      ],
+      "frameWidth": 224,
+      "frameHeight": 200,
+      "frames": 35,
+      "fps": 35,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "1.00s",
+      "transparent": true,
+      "anchor": "pivot 112,100",
+      "trigger": "共鳴：蒸氣爆炸（火＋冰）",
+      "blendMode": "NORMAL",
+      "displayScale": 0.7,
+      "output": "public/assets/vfx/steam.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#1a2030",
+          "#3a4660",
+          "#6a7a96",
+          "#a6b6cc",
+          "#d6e2ee",
+          "#f2f8ff",
+          "#ffffff"
+        ],
+        "accent": [
+          "#2a3240",
+          "#6a7a90",
+          "#b8c8d8",
+          "#e8f0f8",
+          "#ffffff"
+        ]
+      }
+    },
+    {
+      "id": "fx_shatter",
+      "category": "resonance",
+      "description": "冰藍色爆擊星芒、碎冰四射",
+      "generator": "pixelfx",
+      "effect": "impacts/crit-hit",
+      "prompt": "pixelfx impacts/crit-hit，重新配色",
+      "colors": [
+        "#0c1430",
+        "#162c5c",
+        "#1f4f94",
+        "#2f7fcc",
+        "#58b4ec",
+        "#9bdcff",
+        "#d8f4ff",
+        "#ffffff"
+      ],
+      "accent": null,
+      "frameWidth": 216,
+      "frameHeight": 136,
+      "frames": 19,
+      "fps": 30,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "0.63s",
+      "transparent": true,
+      "anchor": "pivot 84,106",
+      "trigger": "共鳴：碎裂（冰＋雷）",
+      "blendMode": "NORMAL",
+      "displayScale": 0.6,
+      "output": "public/assets/vfx/shatter.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#0c1430",
+          "#162c5c",
+          "#1f4f94",
+          "#2f7fcc",
+          "#58b4ec",
+          "#9bdcff",
+          "#d8f4ff",
+          "#ffffff"
+        ],
+        "height": 4
+      }
+    },
+    {
+      "id": "fx_overload",
+      "category": "resonance",
+      "description": "橘黃電漿球爆開、電弧外竄",
+      "generator": "pixelfx",
+      "effect": "explosions/plasma-explosion",
+      "prompt": "pixelfx explosions/plasma-explosion，重新配色",
+      "colors": [
+        "#1f0b10",
+        "#4a1118",
+        "#8c1d1c",
+        "#cc3a1a",
+        "#f2701f",
+        "#ffae35",
+        "#ffe27a",
+        "#fff8d6"
+      ],
+      "accent": [
+        "#3d1012",
+        "#a8301a",
+        "#ffd23c",
+        "#fff08a",
+        "#ffffff"
+      ],
+      "frameWidth": 224,
+      "frameHeight": 200,
+      "frames": 35,
+      "fps": 35,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "1.00s",
+      "transparent": true,
+      "anchor": "pivot 112,100",
+      "trigger": "共鳴：過載（火＋雷）",
+      "blendMode": "NORMAL",
+      "displayScale": 0.8,
+      "output": "public/assets/vfx/overload.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#1f0b10",
+          "#4a1118",
+          "#8c1d1c",
+          "#cc3a1a",
+          "#f2701f",
+          "#ffae35",
+          "#ffe27a",
+          "#fff8d6"
+        ],
+        "accent": [
+          "#3d1012",
+          "#a8301a",
+          "#ffd23c",
+          "#fff08a",
+          "#ffffff"
+        ]
+      }
+    },
+    {
+      "id": "fx_death",
+      "category": "death",
+      "description": "灰色煙霧球噗一聲散開",
+      "generator": "pixelfx",
+      "effect": "spawn/poof",
+      "prompt": "pixelfx spawn/poof，重新配色",
+      "colors": [
+        "#0e0c12",
+        "#1d1a22",
+        "#2e2a35",
+        "#433e4b",
+        "#5c5664",
+        "#7b7484",
+        "#a39cab"
+      ],
+      "accent": null,
+      "frameWidth": 112,
+      "frameHeight": 92,
+      "frames": 33,
+      "fps": 40,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "0.82s",
+      "transparent": true,
+      "anchor": "pivot 56,80",
+      "trigger": "一般敵人死亡",
+      "blendMode": "NORMAL",
+      "displayScale": 0.5,
+      "output": "public/assets/vfx/death.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#0e0c12",
+          "#1d1a22",
+          "#2e2a35",
+          "#433e4b",
+          "#5c5664",
+          "#7b7484",
+          "#a39cab"
+        ]
+      }
+    },
+    {
+      "id": "fx_levelup",
+      "category": "ui",
+      "description": "金色閃光十字與光環",
+      "generator": "pixelfx",
+      "effect": "pickups/collect-burst",
+      "prompt": "pixelfx pickups/collect-burst，重新配色",
+      "colors": [
+        "#2a1c08",
+        "#5a3e10",
+        "#9a6c18",
+        "#d8a428",
+        "#ffd84a",
+        "#fff09a",
+        "#fffbe6",
+        "#ffffff"
+      ],
+      "accent": null,
+      "frameWidth": 112,
+      "frameHeight": 108,
+      "frames": 28,
+      "fps": 30,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "0.93s",
+      "transparent": true,
+      "anchor": "pivot 56,94",
+      "trigger": "玩家升級",
+      "blendMode": "NORMAL",
+      "displayScale": 1.0,
+      "output": "public/assets/vfx/levelup.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#2a1c08",
+          "#5a3e10",
+          "#9a6c18",
+          "#d8a428",
+          "#ffd84a",
+          "#fff09a",
+          "#fffbe6",
+          "#ffffff"
+        ]
+      }
+    },
+    {
+      "id": "fx_heal",
+      "category": "pickup",
+      "description": "綠色閃光十字與光環",
+      "generator": "pixelfx",
+      "effect": "pickups/collect-burst",
+      "prompt": "pixelfx pickups/collect-burst，重新配色",
+      "colors": [
+        "#08201a",
+        "#0f3f2c",
+        "#17663e",
+        "#24924e",
+        "#3ec466",
+        "#7ee88a",
+        "#c8ffc4",
+        "#ffffff"
+      ],
+      "accent": null,
+      "frameWidth": 112,
+      "frameHeight": 108,
+      "frames": 28,
+      "fps": 30,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "0.93s",
+      "transparent": true,
+      "anchor": "pivot 56,94",
+      "trigger": "撿到回血心",
+      "blendMode": "NORMAL",
+      "displayScale": 0.7,
+      "output": "public/assets/vfx/heal.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#08201a",
+          "#0f3f2c",
+          "#17663e",
+          "#24924e",
+          "#3ec466",
+          "#7ee88a",
+          "#c8ffc4",
+          "#ffffff"
+        ]
+      }
+    },
+    {
+      "id": "fx_slam",
+      "category": "boss",
+      "description": "石灰色重擊塊狀衝擊與塵土",
+      "generator": "pixelfx",
+      "effect": "impacts/blunt-hit",
+      "prompt": "pixelfx impacts/blunt-hit，重新配色",
+      "colors": [
+        "#0e0e12",
+        "#1c1c24",
+        "#2c2c38",
+        "#42424f",
+        "#5c5c6b",
+        "#7d7d8c",
+        "#a4a4b2",
+        "#d0d0da"
+      ],
+      "accent": null,
+      "frameWidth": 128,
+      "frameHeight": 88,
+      "frames": 19,
+      "fps": 30,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "0.63s",
+      "transparent": true,
+      "anchor": "pivot 64,72",
+      "trigger": "Boss 重擊地面、巨石落地",
+      "blendMode": "NORMAL",
+      "displayScale": 1.8,
+      "output": "public/assets/vfx/slam.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#0e0e12",
+          "#1c1c24",
+          "#2c2c38",
+          "#42424f",
+          "#5c5c6b",
+          "#7d7d8c",
+          "#a4a4b2",
+          "#d0d0da"
+        ],
+        "height": 6
+      }
+    },
+    {
+      "id": "fx_boss_death",
+      "category": "boss",
+      "description": "青色電漿大爆炸",
+      "generator": "pixelfx",
+      "effect": "explosions/plasma-explosion",
+      "prompt": "pixelfx explosions/plasma-explosion，重新配色",
+      "colors": [
+        "#041418",
+        "#08303a",
+        "#0c5260",
+        "#108088",
+        "#18b4b0",
+        "#4ce8d8",
+        "#b4fff0",
+        "#ffffff"
+      ],
+      "accent": [
+        "#08303a",
+        "#108088",
+        "#4ce8d8",
+        "#b4fff0",
+        "#ffffff"
+      ],
+      "frameWidth": 224,
+      "frameHeight": 200,
+      "frames": 35,
+      "fps": 20,
+      "renderFps": 20,
+      "loop": false,
+      "duration": "1.75s",
+      "transparent": true,
+      "anchor": "pivot 112,100",
+      "trigger": "Boss 被擊敗",
+      "blendMode": "NORMAL",
+      "displayScale": 2.0,
+      "output": "public/assets/vfx/boss_death.png",
+      "status": "done",
+      "pixelfxOptions": {
+        "palette": [
+          "#041418",
+          "#08303a",
+          "#0c5260",
+          "#108088",
+          "#18b4b0",
+          "#4ce8d8",
+          "#b4fff0",
+          "#ffffff"
+        ],
+        "accent": [
+          "#08303a",
+          "#108088",
+          "#4ce8d8",
+          "#b4fff0",
+          "#ffffff"
+        ]
+      }
+    }
+  ]
+}

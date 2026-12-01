@@ -1,0 +1,745 @@
+{
+  "_units": "surviveSec / events.at：秒；*Ms：毫秒；speed：px/s；hpMul、speedMul、xpMul：倍率；chance：0~1。說明見 GAME_BALANCE.md；damageMul：一般敵人與骨箭傷害倍率",
+  "stages": [
+    {
+      "id": 1,
+      "name": "墓園入口",
+      "subtitle": "亡者在月光下甦醒",
+      "ground": "ground",
+      "groundTint": "#ffffff",
+      "surviveSec": 90,
+      "enemies": {
+        "ghoul": 1
+      },
+      "spawn": {
+        "startIntervalMs": 950,
+        "endIntervalMs": 520,
+        "batch": 1
+      },
+      "hpMul": 1.0,
+      "speedMul": 1.0,
+      "xpMul": 1.0,
+      "eliteChance": 0,
+      "events": [
+        {
+          "at": 60,
+          "type": "ring",
+          "kind": "ghoul",
+          "count": 18
+        }
+      ],
+      "hazards": {},
+      "ranks": {
+        "S": 5800,
+        "A": 4400,
+        "B": 3000
+      },
+      "boss": {
+        "key": "boss1",
+        "name": "掘墓人",
+        "tint": "#8a7a5a",
+        "hp": 700,
+        "radius": 30,
+        "speed": 52,
+        "speedPhase2": 70,
+        "contactDamage": 16,
+        "attackEveryMs": 2600,
+        "attackEveryMsPhase2": 1900,
+        "attacks": [
+          "slam",
+          "lob",
+          "summon"
+        ],
+        "phase2Add": [
+          "lob"
+        ],
+        "params": {
+          "slam": {
+            "radius": 90,
+            "telegraphMs": 900,
+            "damage": 18
+          },
+          "lob": {
+            "count": 3,
+            "countPhase2": 5,
+            "radius": 36,
+            "telegraphMs": 900,
+            "damage": 14,
+            "spread": 110,
+            "tex": "mud"
+          },
+          "summon": {
+            "kind": "ghoul",
+            "count": 5
+          }
+        },
+        "score": 1500
+      },
+      "damageMul": 1.0
+    },
+    {
+      "id": 2,
+      "name": "枯樹林",
+      "subtitle": "蝙蝠在枯枝間盤旋",
+      "ground": "ground2",
+      "groundTint": "#c9a27a",
+      "surviveSec": 120,
+      "enemies": {
+        "ghoul": 1,
+        "bat": 0.7
+      },
+      "spawn": {
+        "startIntervalMs": 880,
+        "endIntervalMs": 440,
+        "batch": 1
+      },
+      "hpMul": 1.2,
+      "speedMul": 1.0,
+      "xpMul": 1.25,
+      "eliteChance": 0,
+      "events": [
+        {
+          "at": 40,
+          "type": "swarm",
+          "kind": "bat",
+          "count": 14
+        },
+        {
+          "at": 80,
+          "type": "swarm",
+          "kind": "bat",
+          "count": 18
+        },
+        {
+          "at": 110,
+          "type": "swarm",
+          "kind": "bat",
+          "count": 22
+        }
+      ],
+      "hazards": {},
+      "ranks": {
+        "S": 8100,
+        "A": 6200,
+        "B": 4200
+      },
+      "boss": {
+        "key": "boss2",
+        "name": "蝙蝠王",
+        "tint": "#8a4aa8",
+        "hp": 1100,
+        "radius": 30,
+        "speed": 70,
+        "speedPhase2": 90,
+        "contactDamage": 16,
+        "attackEveryMs": 2300,
+        "attackEveryMsPhase2": 1700,
+        "attacks": [
+          "dash",
+          "ring",
+          "summon"
+        ],
+        "phase2Add": [
+          "fan"
+        ],
+        "params": {
+          "dash": {
+            "telegraphMs": 700,
+            "speed": 520,
+            "durationMs": 650,
+            "damage": 20,
+            "width": 40
+          },
+          "ring": {
+            "count": 14,
+            "countPhase2": 20,
+            "speed": 150,
+            "damage": 10,
+            "tex": "bshot_sonic"
+          },
+          "summon": {
+            "kind": "bat",
+            "count": 6
+          },
+          "fan": {
+            "count": 5,
+            "spreadDeg": 50,
+            "speed": 190,
+            "damage": 10,
+            "volleys": 2,
+            "gapMs": 300,
+            "tex": "bshot_sonic"
+          }
+        },
+        "score": 2000
+      },
+      "damageMul": 1.1
+    },
+    {
+      "id": 3,
+      "name": "骸骨小徑",
+      "subtitle": "白骨鋪成的道路，弓弦聲此起彼落",
+      "ground": "ground3",
+      "groundTint": "#bdb6a2",
+      "surviveSec": 120,
+      "enemies": {
+        "ghoul": 1,
+        "bat": 0.4,
+        "archer": 0.55
+      },
+      "spawn": {
+        "startIntervalMs": 820,
+        "endIntervalMs": 400,
+        "batch": 1
+      },
+      "hpMul": 1.45,
+      "speedMul": 1.03,
+      "xpMul": 1.5,
+      "eliteChance": 0.01,
+      "events": [
+        {
+          "at": 90,
+          "type": "ring",
+          "kind": "archer",
+          "count": 10
+        }
+      ],
+      "hazards": {},
+      "ranks": {
+        "S": 10000,
+        "A": 7600,
+        "B": 5200
+      },
+      "boss": {
+        "key": "boss3",
+        "name": "骷髏將軍",
+        "tint": "#a83a3a",
+        "hp": 1500,
+        "radius": 32,
+        "speed": 58,
+        "speedPhase2": 76,
+        "contactDamage": 18,
+        "attackEveryMs": 2300,
+        "attackEveryMsPhase2": 1700,
+        "attacks": [
+          "fan",
+          "dash",
+          "summon"
+        ],
+        "phase2Add": [
+          "slam"
+        ],
+        "params": {
+          "fan": {
+            "count": 7,
+            "spreadDeg": 70,
+            "speed": 230,
+            "damage": 11,
+            "volleys": 3,
+            "gapMs": 280,
+            "tex": "arrow"
+          },
+          "dash": {
+            "telegraphMs": 750,
+            "speed": 480,
+            "durationMs": 700,
+            "damage": 22,
+            "width": 44
+          },
+          "summon": {
+            "kind": "archer",
+            "count": 4
+          },
+          "slam": {
+            "radius": 110,
+            "telegraphMs": 850,
+            "damage": 22
+          }
+        },
+        "score": 2500
+      },
+      "damageMul": 1.2
+    },
+    {
+      "id": 4,
+      "name": "廢棄禮拜堂",
+      "subtitle": "破碎的彩窗下，鐘聲仍在迴盪",
+      "ground": "ground4",
+      "groundTint": "#a99ac9",
+      "surviveSec": 150,
+      "enemies": {
+        "ghoul": 1,
+        "bat": 0.55,
+        "archer": 0.4
+      },
+      "spawn": {
+        "startIntervalMs": 780,
+        "endIntervalMs": 360,
+        "batch": 1
+      },
+      "hpMul": 1.75,
+      "speedMul": 1.05,
+      "xpMul": 1.75,
+      "eliteChance": 0.015,
+      "events": [
+        {
+          "at": 60,
+          "type": "ring",
+          "kind": "ghoul",
+          "count": 26
+        },
+        {
+          "at": 120,
+          "type": "ring",
+          "kind": "ghoul",
+          "count": 32
+        }
+      ],
+      "hazards": {},
+      "ranks": {
+        "S": 13500,
+        "A": 10200,
+        "B": 7000
+      },
+      "boss": {
+        "key": "boss4",
+        "name": "鐘樓幽靈",
+        "tint": "#7ad6d0",
+        "hp": 1900,
+        "radius": 30,
+        "speed": 50,
+        "speedPhase2": 64,
+        "contactDamage": 16,
+        "attackEveryMs": 2200,
+        "attackEveryMsPhase2": 1600,
+        "attacks": [
+          "teleport",
+          "ring",
+          "wave"
+        ],
+        "phase2Add": [
+          "spiral"
+        ],
+        "params": {
+          "teleport": {
+            "telegraphMs": 650,
+            "distance": 170
+          },
+          "ring": {
+            "count": 16,
+            "countPhase2": 22,
+            "speed": 140,
+            "damage": 12,
+            "tex": "bshot_dark"
+          },
+          "wave": {
+            "speed": 230,
+            "maxRadius": 520,
+            "thickness": 16,
+            "gapDeg": 65,
+            "damage": 18,
+            "telegraphMs": 600
+          },
+          "spiral": {
+            "durationMs": 2600,
+            "ratePerSec": 14,
+            "arms": 3,
+            "rotSpeed": 2.2,
+            "speed": 150,
+            "damage": 10,
+            "tex": "bshot_dark"
+          }
+        },
+        "score": 3000
+      },
+      "damageMul": 1.35
+    },
+    {
+      "id": 5,
+      "name": "毒沼墓地",
+      "subtitle": "腐爛的沼氣從墳墓間冒出",
+      "ground": "ground5",
+      "groundTint": "#8fbf6a",
+      "surviveSec": 150,
+      "enemies": {
+        "ghoul": 1,
+        "bat": 0.4,
+        "archer": 0.35
+      },
+      "spawn": {
+        "startIntervalMs": 740,
+        "endIntervalMs": 330,
+        "batch": 1
+      },
+      "hpMul": 2.1,
+      "speedMul": 1.08,
+      "xpMul": 2.0,
+      "eliteChance": 0.02,
+      "events": [
+        {
+          "at": 100,
+          "type": "ring",
+          "kind": "ghoul",
+          "count": 30
+        }
+      ],
+      "hazards": {
+        "poison": {
+          "everyMs": 4500,
+          "radius": 54,
+          "lifeMs": 7000,
+          "damage": 6,
+          "warnMs": 1000
+        }
+      },
+      "ranks": {
+        "S": 15000,
+        "A": 11400,
+        "B": 7800
+      },
+      "boss": {
+        "key": "boss5",
+        "name": "沼澤腐屍巨獸",
+        "tint": "#6a9a3a",
+        "hp": 2300,
+        "radius": 40,
+        "speed": 40,
+        "speedPhase2": 54,
+        "contactDamage": 20,
+        "attackEveryMs": 2400,
+        "attackEveryMsPhase2": 1800,
+        "attacks": [
+          "lob",
+          "slam",
+          "summon"
+        ],
+        "phase2Add": [
+          "ring"
+        ],
+        "params": {
+          "lob": {
+            "count": 3,
+            "countPhase2": 5,
+            "radius": 44,
+            "telegraphMs": 950,
+            "damage": 14,
+            "spread": 130,
+            "tex": "poisonball",
+            "pool": {
+              "radius": 46,
+              "lifeMs": 5000,
+              "damage": 6
+            }
+          },
+          "slam": {
+            "radius": 120,
+            "telegraphMs": 950,
+            "damage": 24
+          },
+          "summon": {
+            "kind": "ghoul",
+            "count": 7
+          },
+          "ring": {
+            "count": 14,
+            "countPhase2": 18,
+            "speed": 130,
+            "damage": 11,
+            "tex": "poisonball"
+          }
+        },
+        "score": 3500
+      },
+      "damageMul": 1.4
+    },
+    {
+      "id": 6,
+      "name": "地下墓穴",
+      "subtitle": "黑暗吞噬了月光",
+      "ground": "ground6",
+      "groundTint": "#9a8f86",
+      "surviveSec": 150,
+      "enemies": {
+        "ghoul": 1,
+        "bat": 0.6,
+        "archer": 0.45
+      },
+      "spawn": {
+        "startIntervalMs": 700,
+        "endIntervalMs": 310,
+        "batch": 1
+      },
+      "hpMul": 2.5,
+      "speedMul": 1.15,
+      "xpMul": 2.25,
+      "eliteChance": 0.025,
+      "events": [
+        {
+          "at": 75,
+          "type": "swarm",
+          "kind": "bat",
+          "count": 24
+        },
+        {
+          "at": 130,
+          "type": "ring",
+          "kind": "ghoul",
+          "count": 34
+        }
+      ],
+      "hazards": {
+        "darkness": 0.55
+      },
+      "ranks": {
+        "S": 16200,
+        "A": 12300,
+        "B": 8500
+      },
+      "boss": {
+        "key": "boss6",
+        "name": "骸骨聚合體",
+        "tint": "#d8d0b8",
+        "hp": 2700,
+        "radius": 40,
+        "speed": 46,
+        "speedPhase2": 62,
+        "contactDamage": 22,
+        "attackEveryMs": 2300,
+        "attackEveryMsPhase2": 1700,
+        "attacks": [
+          "spiral",
+          "dash",
+          "wave"
+        ],
+        "phase2Add": [
+          "ring"
+        ],
+        "params": {
+          "spiral": {
+            "durationMs": 2800,
+            "ratePerSec": 12,
+            "arms": 4,
+            "rotSpeed": 1.8,
+            "speed": 160,
+            "damage": 12,
+            "tex": "bshot_bone"
+          },
+          "dash": {
+            "telegraphMs": 800,
+            "speed": 460,
+            "durationMs": 750,
+            "damage": 24,
+            "width": 56
+          },
+          "wave": {
+            "speed": 240,
+            "maxRadius": 540,
+            "thickness": 18,
+            "gapDeg": 60,
+            "damage": 20,
+            "telegraphMs": 650
+          },
+          "ring": {
+            "count": 18,
+            "countPhase2": 24,
+            "speed": 150,
+            "damage": 12,
+            "tex": "bshot_bone"
+          }
+        },
+        "score": 4000
+      },
+      "damageMul": 1.45
+    },
+    {
+      "id": 7,
+      "name": "血月祭壇",
+      "subtitle": "血色的月亮讓亡者更加狂暴",
+      "ground": "ground7",
+      "groundTint": "#d07070",
+      "surviveSec": 180,
+      "enemies": {
+        "ghoul": 1,
+        "bat": 0.6,
+        "archer": 0.5
+      },
+      "spawn": {
+        "startIntervalMs": 660,
+        "endIntervalMs": 290,
+        "batch": 1
+      },
+      "hpMul": 2.9,
+      "speedMul": 1.15,
+      "xpMul": 2.5,
+      "eliteChance": 0.04,
+      "events": [
+        {
+          "at": 90,
+          "type": "swarm",
+          "kind": "bat",
+          "count": 26
+        },
+        {
+          "at": 150,
+          "type": "ring",
+          "kind": "ghoul",
+          "count": 36
+        }
+      ],
+      "hazards": {
+        "bloodMoon": true
+      },
+      "ranks": {
+        "S": 20000,
+        "A": 15200,
+        "B": 10400
+      },
+      "boss": {
+        "key": "boss7",
+        "name": "吸血鬼伯爵",
+        "tint": "#c03040",
+        "hp": 2000,
+        "radius": 30,
+        "speed": 62,
+        "speedPhase2": 80,
+        "contactDamage": 20,
+        "attackEveryMs": 2100,
+        "attackEveryMsPhase2": 1550,
+        "attacks": [
+          "teleport",
+          "spiral",
+          "fan",
+          "summon"
+        ],
+        "phase2Add": [
+          "ring"
+        ],
+        "params": {
+          "teleport": {
+            "telegraphMs": 550,
+            "distance": 180
+          },
+          "spiral": {
+            "durationMs": 2400,
+            "ratePerSec": 16,
+            "arms": 2,
+            "rotSpeed": 2.6,
+            "speed": 170,
+            "damage": 12,
+            "tex": "bshot_blood"
+          },
+          "fan": {
+            "count": 5,
+            "spreadDeg": 45,
+            "speed": 260,
+            "damage": 14,
+            "volleys": 3,
+            "gapMs": 220,
+            "tex": "bshot_blood"
+          },
+          "summon": {
+            "kind": "bat",
+            "count": 8
+          },
+          "ring": {
+            "count": 20,
+            "countPhase2": 26,
+            "speed": 160,
+            "damage": 12,
+            "tex": "bshot_blood"
+          }
+        },
+        "score": 4500
+      },
+      "damageMul": 1.5
+    },
+    {
+      "id": 8,
+      "name": "守墓者之門",
+      "subtitle": "午夜鐘響，最後的守護者甦醒",
+      "ground": "ground8",
+      "groundTint": "#9fb4d8",
+      "surviveSec": 120,
+      "enemies": {
+        "ghoul": 1,
+        "bat": 0.55,
+        "archer": 0.45
+      },
+      "spawn": {
+        "startIntervalMs": 600,
+        "endIntervalMs": 280,
+        "batch": 2
+      },
+      "hpMul": 3.1,
+      "speedMul": 1.18,
+      "xpMul": 2.7,
+      "eliteChance": 0.04,
+      "events": [
+        {
+          "at": 90,
+          "type": "ring",
+          "kind": "ghoul",
+          "count": 36
+        }
+      ],
+      "hazards": {},
+      "ranks": {
+        "S": 21000,
+        "A": 16000,
+        "B": 11000
+      },
+      "boss": {
+        "key": "boss",
+        "name": "巨型守墓石像",
+        "tint": "#ffffff",
+        "hp": 2200,
+        "radius": 46,
+        "speed": 42,
+        "speedPhase2": 62,
+        "contactDamage": 22,
+        "attackEveryMs": 2500,
+        "attackEveryMsPhase2": 1750,
+        "attacks": [
+          "slam",
+          "lob",
+          "slam"
+        ],
+        "phase2Add": [
+          "wave",
+          "summon"
+        ],
+        "params": {
+          "slam": {
+            "radius": 125,
+            "telegraphMs": 950,
+            "damage": 26,
+            "waveInPhase2": true
+          },
+          "lob": {
+            "count": 3,
+            "countPhase2": 5,
+            "radius": 42,
+            "telegraphMs": 850,
+            "damage": 18,
+            "spread": 120,
+            "tex": "rock"
+          },
+          "wave": {
+            "speed": 250,
+            "maxRadius": 560,
+            "thickness": 16,
+            "gapDeg": 60,
+            "damage": 20,
+            "telegraphMs": 600
+          },
+          "summon": {
+            "kind": "ghoul",
+            "count": 6
+          }
+        },
+        "score": 5000
+      },
+      "damageMul": 1.3
+    }
+  ]
+}

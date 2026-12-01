@@ -1,0 +1,185 @@
+{
+  "_format": "《墓光》素材清單：只記錄實際存在的檔案。path 相對於 public/。BootScene 透過 src/config/assetList.js 讀取。",
+  "images": [
+    {
+      "key": "player",
+      "path": "assets/sprites/player.png",
+      "category": "player",
+      "sourceSize": [
+        717,
+        892
+      ],
+      "size": [
+        39,
+        48
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title",
+      "status": "done",
+      "source": "art/raw/player_master.jpg"
+    }
+  ],
+  "sheets": [
+    {
+      "key": "fx_fire_hit_sheet",
+      "anim": "fx_fire_hit",
+      "path": "assets/vfx/fire_hit.png",
+      "frameWidth": 136,
+      "frameHeight": 80,
+      "frames": 11,
+      "fps": 30,
+      "loop": false,
+      "origin": [
+        0.324,
+        0.8
+      ],
+      "scale": 0.6,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_lightning_sheet",
+      "anim": "fx_lightning",
+      "path": "assets/vfx/lightning.png",
+      "frameWidth": 144,
+      "frameHeight": 112,
+      "frames": 19,
+      "fps": 30,
+      "loop": false,
+      "origin": [
+        0.528,
+        0.5
+      ],
+      "scale": 0.8,
+      "blend": "ADD"
+    },
+    {
+      "key": "fx_steam_sheet",
+      "anim": "fx_steam",
+      "path": "assets/vfx/steam.png",
+      "frameWidth": 224,
+      "frameHeight": 200,
+      "frames": 35,
+      "fps": 35,
+      "loop": false,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "scale": 0.7,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_shatter_sheet",
+      "anim": "fx_shatter",
+      "path": "assets/vfx/shatter.png",
+      "frameWidth": 216,
+      "frameHeight": 136,
+      "frames": 19,
+      "fps": 30,
+      "loop": false,
+      "origin": [
+        0.389,
+        0.779
+      ],
+      "scale": 0.6,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_overload_sheet",
+      "anim": "fx_overload",
+      "path": "assets/vfx/overload.png",
+      "frameWidth": 224,
+      "frameHeight": 200,
+      "frames": 35,
+      "fps": 35,
+      "loop": false,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "scale": 0.8,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_death_sheet",
+      "anim": "fx_death",
+      "path": "assets/vfx/death.png",
+      "frameWidth": 112,
+      "frameHeight": 92,
+      "frames": 33,
+      "fps": 40,
+      "loop": false,
+      "origin": [
+        0.5,
+        0.87
+      ],
+      "scale": 0.5,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_levelup_sheet",
+      "anim": "fx_levelup",
+      "path": "assets/vfx/levelup.png",
+      "frameWidth": 112,
+      "frameHeight": 108,
+      "frames": 28,
+      "fps": 30,
+      "loop": false,
+      "origin": [
+        0.5,
+        0.87
+      ],
+      "scale": 1.0,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_heal_sheet",
+      "anim": "fx_heal",
+      "path": "assets/vfx/heal.png",
+      "frameWidth": 112,
+      "frameHeight": 108,
+      "frames": 28,
+      "fps": 30,
+      "loop": false,
+      "origin": [
+        0.5,
+        0.87
+      ],
+      "scale": 0.7,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_slam_sheet",
+      "anim": "fx_slam",
+      "path": "assets/vfx/slam.png",
+      "frameWidth": 128,
+      "frameHeight": 88,
+      "frames": 19,
+      "fps": 30,
+      "loop": false,
+      "origin": [
+        0.5,
+        0.818
+      ],
+      "scale": 1.8,
+      "blend": "NORMAL"
+    },
+    {
+      "key": "fx_boss_death_sheet",
+      "anim": "fx_boss_death",
+      "path": "assets/vfx/boss_death.png",
+      "frameWidth": 224,
+      "frameHeight": 200,
+      "frames": 35,
+      "fps": 20,
+      "loop": false,
+      "origin": [
+        0.5,
+        0.5
+      ],
+      "scale": 2.0,
+      "blend": "NORMAL"
+    }
+  ]
+}

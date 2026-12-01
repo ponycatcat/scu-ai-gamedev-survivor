@@ -1,0 +1,9 @@
+node_modules/
+dist/
+vendor/
+.DS_Store
+*.log
+# 第三方 Skills 複本（用 skills-lock.json 重新安裝）與本機設定
+.claude/
+# 素材處理的測試輸出
+art/test/

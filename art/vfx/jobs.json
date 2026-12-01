@@ -1,0 +1,173 @@
+{
+ "fire_hit": [
+  "impacts/hit-spark",
+  {
+   "palette": [
+    "#1f0b10",
+    "#4a1118",
+    "#8c1d1c",
+    "#cc3a1a",
+    "#f2701f",
+    "#ffae35",
+    "#ffe27a",
+    "#fff8d6"
+   ],
+   "height": 4
+  }
+ ],
+ "lightning": [
+  "lightning/zap-hit",
+  {
+   "palette": [
+    "#24160a",
+    "#5e3a0c",
+    "#a8680f",
+    "#e8a218",
+    "#ffd23c",
+    "#fff08a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "steam": [
+  "explosions/plasma-explosion",
+  {
+   "palette": [
+    "#1a2030",
+    "#3a4660",
+    "#6a7a96",
+    "#a6b6cc",
+    "#d6e2ee",
+    "#f2f8ff",
+    "#ffffff"
+   ],
+   "accent": [
+    "#2a3240",
+    "#6a7a90",
+    "#b8c8d8",
+    "#e8f0f8",
+    "#ffffff"
+   ]
+  }
+ ],
+ "shatter": [
+  "impacts/crit-hit",
+  {
+   "palette": [
+    "#0c1430",
+    "#162c5c",
+    "#1f4f94",
+    "#2f7fcc",
+    "#58b4ec",
+    "#9bdcff",
+    "#d8f4ff",
+    "#ffffff"
+   ],
+   "height": 4
+  }
+ ],
+ "overload": [
+  "explosions/plasma-explosion",
+  {
+   "palette": [
+    "#1f0b10",
+    "#4a1118",
+    "#8c1d1c",
+    "#cc3a1a",
+    "#f2701f",
+    "#ffae35",
+    "#ffe27a",
+    "#fff8d6"
+   ],
+   "accent": [
+    "#3d1012",
+    "#a8301a",
+    "#ffd23c",
+    "#fff08a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "death": [
+  "spawn/poof",
+  {
+   "palette": [
+    "#0e0c12",
+    "#1d1a22",
+    "#2e2a35",
+    "#433e4b",
+    "#5c5664",
+    "#7b7484",
+    "#a39cab"
+   ]
+  }
+ ],
+ "levelup": [
+  "pickups/collect-burst",
+  {
+   "palette": [
+    "#2a1c08",
+    "#5a3e10",
+    "#9a6c18",
+    "#d8a428",
+    "#ffd84a",
+    "#fff09a",
+    "#fffbe6",
+    "#ffffff"
+   ]
+  }
+ ],
+ "heal": [
+  "pickups/collect-burst",
+  {
+   "palette": [
+    "#08201a",
+    "#0f3f2c",
+    "#17663e",
+    "#24924e",
+    "#3ec466",
+    "#7ee88a",
+    "#c8ffc4",
+    "#ffffff"
+   ]
+  }
+ ],
+ "slam": [
+  "impacts/blunt-hit",
+  {
+   "palette": [
+    "#0e0e12",
+    "#1c1c24",
+    "#2c2c38",
+    "#42424f",
+    "#5c5c6b",
+    "#7d7d8c",
+    "#a4a4b2",
+    "#d0d0da"
+   ],
+   "height": 6
+  }
+ ],
+ "boss_death": [
+  "explosions/plasma-explosion",
+  {
+   "palette": [
+    "#041418",
+    "#08303a",
+    "#0c5260",
+    "#108088",
+    "#18b4b0",
+    "#4ce8d8",
+    "#b4fff0",
+    "#ffffff"
+   ],
+   "accent": [
+    "#08303a",
+    "#108088",
+    "#4ce8d8",
+    "#b4fff0",
+    "#ffffff"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #07080d;
+  overflow: hidden;
+}
+#game {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* 俐方體 11 號（Cubic 11）像素中文字型，授權見 public/fonts/Cubic_11-OFL.txt */
+@font-face {
+  font-family: 'Cubic11';
+  src: url('/fonts/Cubic_11.woff2') format('woff2');
+  font-display: block;
+}
