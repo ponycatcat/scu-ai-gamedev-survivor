@@ -5,18 +5,18 @@
       "id": "player",
       "category": "player",
       "description": "玩家：元素法師",
-      "sourceHeight": null,
+      "sourceHeight": 1116,
       "displayHeight": 48,
       "transparent": true,
       "output": "public/assets/sprites/player.png",
       "priority": 1,
       "status": "done",
-      "raw": "art/raw/player_master.jpg",
+      "raw": "art/raw/player.jpg",
       "prompt": "見 CONCEPT_PROMPT.md 圖 2",
       "generator": "developer-image-ai (prompt by AI)",
       "references": [],
       "direction": "right",
-      "sourceWidth": null,
+      "sourceWidth": 2000,
       "process": "sprite"
     },
     {
@@ -27,16 +27,17 @@
       "transparent": true,
       "output": "public/assets/enemies/ghoul.png",
       "priority": 2,
-      "status": "pending",
+      "status": "done",
       "prompt": "A single pixel art enemy sprite for a graveyard survivor game: a hunched rotting ghoul (zombie), chibi proportions about 2.5 heads tall, grey-green decaying skin (#4f6b3a, #6d8b4f), glowing yellow-green eyes (#d4ff5c), torn dark brown rags, both arms reaching forward, shambling pose.\n16-bit SNES era pixel art game sprite, same pixel size, dark outline and palette style as the attached wizard reference image, crisp hard-edged pixels, no anti-aliasing, top-down 3/4 front view, facing RIGHT, light from the top-left.\nOne character only, centered, filling about 70% of the image height, nothing touching the edges.\nPerfectly flat solid magenta #FF00FF background, no gradient, no shadow, no ground, no text, no watermark, no checkerboard.",
       "generator": "developer-image-ai (prompt by AI)",
       "references": [
         "references/player_master.jpg"
       ],
       "direction": "right",
-      "sourceWidth": null,
-      "sourceHeight": null,
-      "process": "sprite"
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "process": "sprite",
+      "raw": "art/raw/ghoul.jpg"
     },
     {
       "id": "bat",
@@ -46,16 +47,17 @@
       "transparent": true,
       "output": "public/assets/enemies/bat.png",
       "priority": 3,
-      "status": "pending",
+      "status": "done",
       "prompt": "A single pixel art enemy sprite for a graveyard survivor game: a vampire bat with wings spread wide, small round dark purple body (#3a1648, #5a2a6e), glowing red eyes (#ff4a6a), two tiny white fangs, pointed ears, membrane wings with lighter purple veins. Wide and short silhouette, about twice as wide as tall.\n16-bit SNES era pixel art game sprite, same pixel size, dark outline and palette style as the attached wizard reference image, crisp hard-edged pixels, no anti-aliasing, top-down 3/4 front view, flying, facing RIGHT, light from the top-left.\nOne creature only, centered, nothing touching the edges.\nPerfectly flat solid magenta #FF00FF background, no gradient, no shadow, no text, no watermark, no checkerboard.",
       "generator": "developer-image-ai (prompt by AI)",
       "references": [
         "references/player_master.jpg"
       ],
       "direction": "right",
-      "sourceWidth": null,
-      "sourceHeight": null,
-      "process": "sprite"
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "process": "sprite",
+      "raw": "art/raw/bat.jpg"
     },
     {
       "id": "archer",
@@ -65,16 +67,17 @@
       "transparent": true,
       "output": "public/assets/enemies/archer.png",
       "priority": 4,
-      "status": "pending",
+      "status": "done",
       "prompt": "A single pixel art enemy sprite for a graveyard survivor game: a skeleton archer, chibi proportions about 2.5 heads tall, ivory bones (#e8e2cf, #c9c1a6), a tattered dark brown hooded cloak over the shoulders, tiny red glowing eye sockets (#ff4a4a), holding a wooden bow drawn and aimed to the right.\n16-bit SNES era pixel art game sprite, same pixel size, dark outline and palette style as the attached wizard reference image, crisp hard-edged pixels, no anti-aliasing, top-down 3/4 front view, facing RIGHT, light from the top-left.\nOne character only, centered, filling about 70% of the image height, nothing touching the edges, no arrow flying separately.\nPerfectly flat solid magenta #FF00FF background, no gradient, no shadow, no ground, no text, no watermark, no checkerboard.",
       "generator": "developer-image-ai (prompt by AI)",
       "references": [
         "references/player_master.jpg"
       ],
       "direction": "right",
-      "sourceWidth": null,
-      "sourceHeight": null,
-      "process": "sprite"
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "process": "sprite",
+      "raw": "art/raw/archer.jpg"
     },
     {
       "id": "ground",
@@ -85,16 +88,17 @@
       "transparent": false,
       "output": "public/assets/backgrounds/ground.png",
       "priority": 5,
-      "status": "pending",
+      "status": "done",
       "prompt": "A seamless tileable top-down pixel art ground texture for a haunted graveyard at night, 16-bit SNES era style, viewed straight from above with no perspective.\nMostly dark mossy green grass (#151b14, #1a2119, #222b20) with a few small patches of worn grey stone paving tiles (#262a2e, #3d4148), tiny pebbles and short grass tufts. Low contrast and dark so characters stand out on top of it. Cold blue moonlight tint.\nThe texture must tile seamlessly on all four edges. Even, uniform distribution, no big focal objects, no tombstones, no trees, no characters, no shadows from objects, no vignette, no border, no text, no watermark.\nSquare image.",
       "generator": "developer-image-ai (prompt by AI)",
       "references": [
         "references/player_master.jpg"
       ],
       "direction": "n/a",
-      "sourceWidth": null,
-      "sourceHeight": null,
-      "process": "tile"
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "process": "tile",
+      "raw": "art/raw/ground.jpg"
     },
     {
       "id": "boss",
@@ -104,16 +108,17 @@
       "transparent": true,
       "output": "public/assets/bosses/boss.png",
       "priority": 6,
-      "status": "pending",
+      "status": "done",
       "prompt": "A single pixel art boss sprite for a graveyard survivor game: a giant stone graveyard guardian golem, like an ancient knight statue come to life. Weathered grey stone blocks (#3a3e48, #4a4f5c, #5c6270) with patches of dark green moss, glowing cyan cracks and carved runes across its chest and arms (#7cf7ff), two glowing cyan eyes in a helm-like stone head, very broad shoulders, massive heavy fists, short thick legs. Menacing and heavy.\n16-bit SNES era pixel art game sprite, same pixel size, dark outline and palette style as the attached wizard reference image, crisp hard-edged pixels, no anti-aliasing, top-down 3/4 front view, facing RIGHT, standing pose, light from the top-left.\nOne character only, centered, filling about 80% of the image height, nothing touching the edges.\nPerfectly flat solid magenta #FF00FF background, no gradient, no shadow, no ground, no text, no watermark, no checkerboard.",
       "generator": "developer-image-ai (prompt by AI)",
       "references": [
         "references/player_master.jpg"
       ],
       "direction": "right",
-      "sourceWidth": null,
-      "sourceHeight": null,
-      "process": "sprite"
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "process": "sprite",
+      "raw": "art/raw/boss.jpg"
     },
     {
       "id": "props",
@@ -128,16 +133,17 @@
       "transparent": true,
       "output": "public/assets/sprites/props_*.png",
       "priority": 7,
-      "status": "pending",
+      "status": "done",
       "prompt": "A pixel art prop sheet for a haunted graveyard survivor game: exactly four separate objects in ONE horizontal row, left to right, with wide empty space between them:\n1) a rounded grey stone tombstone with a small engraved cross,\n2) a cracked, slightly tilted grey tombstone with moss,\n3) a weathered stone cross grave marker,\n4) a tall leafless twisted dead tree (about twice as tall as the tombstones).\nGrey stone (#3d4148, #52575f, #7a8190), dark moss green, dark brown-black bark (#2b2320).\n16-bit SNES era pixel art, same pixel size, dark outline and palette style as the attached wizard reference image, crisp hard-edged pixels, no anti-aliasing, top-down 3/4 front view, light from the top-left. Objects do not overlap or touch.\nPerfectly flat solid magenta #FF00FF background, no gradient, no shadow, no ground, no grass, no text, no watermark, no checkerboard.",
       "generator": "developer-image-ai (prompt by AI)",
       "references": [
         "references/player_master.jpg"
       ],
       "direction": "n/a",
-      "sourceWidth": null,
-      "sourceHeight": null,
-      "process": "split"
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "process": "split",
+      "raw": "art/raw/props.jpg"
     },
     {
       "id": "boss1",
@@ -148,16 +154,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 96,
       "displayWidth": null,
       "transparent": true,
       "direction": "right",
       "output": "public/assets/bosses/boss1.png",
       "priority": 8,
-      "status": "pending",
-      "process": "sprite"
+      "status": "done",
+      "process": "sprite",
+      "raw": "art/raw/boss1.jpg"
     },
     {
       "id": "ground2",
@@ -168,16 +175,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 128,
       "displayWidth": 128,
       "transparent": false,
       "direction": "n/a",
       "output": "public/assets/backgrounds/ground2.png",
       "priority": 9,
-      "status": "pending",
-      "process": "tile"
+      "status": "done",
+      "process": "tile",
+      "raw": "art/raw/ground2.jpg"
     },
     {
       "id": "boss2",
@@ -188,16 +196,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 80,
       "displayWidth": null,
       "transparent": true,
       "direction": "right",
       "output": "public/assets/bosses/boss2.png",
       "priority": 10,
-      "status": "pending",
-      "process": "sprite"
+      "status": "done",
+      "process": "sprite",
+      "raw": "art/raw/boss2.jpg"
     },
     {
       "id": "ground3",
@@ -208,16 +217,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 128,
       "displayWidth": 128,
       "transparent": false,
       "direction": "n/a",
       "output": "public/assets/backgrounds/ground3.png",
       "priority": 11,
-      "status": "pending",
-      "process": "tile"
+      "status": "done",
+      "process": "tile",
+      "raw": "art/raw/ground3.jpg"
     },
     {
       "id": "boss3",
@@ -228,16 +238,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 104,
       "displayWidth": null,
       "transparent": true,
       "direction": "right",
       "output": "public/assets/bosses/boss3.png",
       "priority": 12,
-      "status": "pending",
-      "process": "sprite"
+      "status": "done",
+      "process": "sprite",
+      "raw": "art/raw/boss3.jpg"
     },
     {
       "id": "ground4",
@@ -248,16 +259,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 128,
       "displayWidth": 128,
       "transparent": false,
       "direction": "n/a",
       "output": "public/assets/backgrounds/ground4.png",
       "priority": 13,
-      "status": "pending",
-      "process": "tile"
+      "status": "done",
+      "process": "tile",
+      "raw": "art/raw/ground4.jpg"
     },
     {
       "id": "boss4",
@@ -268,16 +280,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 104,
       "displayWidth": null,
       "transparent": true,
       "direction": "right",
       "output": "public/assets/bosses/boss4.png",
       "priority": 14,
-      "status": "pending",
-      "process": "sprite"
+      "status": "done",
+      "process": "sprite",
+      "raw": "art/raw/boss4.jpg"
     },
     {
       "id": "ground5",
@@ -288,16 +301,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 128,
       "displayWidth": 128,
       "transparent": false,
       "direction": "n/a",
       "output": "public/assets/backgrounds/ground5.png",
       "priority": 15,
-      "status": "pending",
-      "process": "tile"
+      "status": "done",
+      "process": "tile",
+      "raw": "art/raw/ground5.jpg"
     },
     {
       "id": "boss5",
@@ -308,16 +322,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 120,
       "displayWidth": null,
       "transparent": true,
       "direction": "right",
       "output": "public/assets/bosses/boss5.png",
       "priority": 16,
-      "status": "pending",
-      "process": "sprite"
+      "status": "done",
+      "process": "sprite",
+      "raw": "art/raw/boss5.jpg"
     },
     {
       "id": "ground6",
@@ -328,16 +343,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 128,
       "displayWidth": 128,
       "transparent": false,
       "direction": "n/a",
       "output": "public/assets/backgrounds/ground6.png",
       "priority": 17,
-      "status": "pending",
-      "process": "tile"
+      "status": "done",
+      "process": "tile",
+      "raw": "art/raw/ground6.jpg"
     },
     {
       "id": "boss6",
@@ -348,16 +364,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 120,
       "displayWidth": null,
       "transparent": true,
       "direction": "right",
       "output": "public/assets/bosses/boss6.png",
       "priority": 18,
-      "status": "pending",
-      "process": "sprite"
+      "status": "done",
+      "process": "sprite",
+      "raw": "art/raw/boss6.jpg"
     },
     {
       "id": "ground7",
@@ -368,16 +385,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 128,
       "displayWidth": 128,
       "transparent": false,
       "direction": "n/a",
       "output": "public/assets/backgrounds/ground7.png",
       "priority": 19,
-      "status": "pending",
-      "process": "tile"
+      "status": "done",
+      "process": "tile",
+      "raw": "art/raw/ground7.jpg"
     },
     {
       "id": "boss7",
@@ -388,16 +406,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 104,
       "displayWidth": null,
       "transparent": true,
       "direction": "right",
       "output": "public/assets/bosses/boss7.png",
       "priority": 20,
-      "status": "pending",
-      "process": "sprite"
+      "status": "done",
+      "process": "sprite",
+      "raw": "art/raw/boss7.jpg"
     },
     {
       "id": "ground8",
@@ -408,16 +427,17 @@
       "references": [
         "references/player_master.jpg"
       ],
-      "sourceWidth": null,
-      "sourceHeight": null,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
       "displayHeight": 128,
       "displayWidth": 128,
       "transparent": false,
       "direction": "n/a",
       "output": "public/assets/backgrounds/ground8.png",
       "priority": 21,
-      "status": "pending",
-      "process": "tile"
+      "status": "done",
+      "process": "tile",
+      "raw": "art/raw/ground8.jpg"
     }
   ]
 }

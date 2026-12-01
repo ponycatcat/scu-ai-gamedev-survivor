@@ -761,7 +761,8 @@ export class GameScene extends Phaser.Scene {
       const y = cy * CHUNK + rnd() * CHUNK;
       if (Math.hypot(x, y) < 120) continue; // 出生點保持空曠
       const r = rnd();
-      const key = r < 0.45 ? 'tomb' : r < 0.7 ? 'cross' : r < 0.88 ? 'deadtree' : 'wisp';
+      let key = r < 0.25 ? 'tomb' : r < 0.45 ? 'tomb2' : r < 0.7 ? 'cross' : r < 0.88 ? 'deadtree' : 'wisp';
+      if (!this.textures.exists(key)) key = 'tomb';
       const img = this.add.image(x, y, key).setDepth(key === 'deadtree' ? 3 : 2).setOrigin(0.5, 1);
       if (key === 'wisp') {
         img.setBlendMode(Phaser.BlendModes.ADD).setDepth(4);

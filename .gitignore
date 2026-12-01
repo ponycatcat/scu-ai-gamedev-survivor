@@ -7,3 +7,6 @@ vendor/
 .claude/
 # 素材處理的測試輸出
 art/test/
+
+# 素材處理預覽（可由 tools/sprite-tool.mjs 重新產生）
+art/preview/

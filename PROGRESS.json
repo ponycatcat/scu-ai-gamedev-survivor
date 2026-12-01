@@ -1,8 +1,8 @@
 {
   "gameType": "倖存者類型 (Survivors-like)",
   "initialScope": "標準版：約 5 分鐘一局，自動攻擊、3 種敵人、撿經驗升級（三選一強化）、第 5 分鐘出 Boss，擊敗 Boss 即勝利；死亡失敗、可重新開始",
-  "currentStep": "STEP 10/12",
-  "currentQuestion": "等待開發者提供圖片",
+  "currentStep": "STEP 13",
+  "currentQuestion": "STEP 13：等待開發者實際試玩並回饋",
   "completedSteps": [
     "STEP 00",
     "STEP 01",
@@ -14,7 +14,9 @@
     "STEP 07",
     "STEP 08",
     "STEP 09",
-    "STEP 11"
+    "STEP 10",
+    "STEP 11",
+    "STEP 12"
   ],
   "answers": {
     "STEP00.gameType": "倖存者類型",
@@ -41,7 +43,7 @@
     "CHANGE.stages": "改為 8 關＋關卡選擇；每關新 Boss 圖、每關新地面圖（開發者 2026-11-30 確認）"
   },
   "pendingApprovals": [
-    "等待開發者生成的圖片：ghoul, bat, archer, ground, boss, props, boss1~boss7, ground2~ground8（共 20 張）"
+    "開發者最終試玩"
   ],
   "approvedDocuments": [
     "AGENTS.md §12",
@@ -57,29 +59,44 @@
   ],
   "generatedAssets": [
     {
-      "id": "player",
-      "file": "public/assets/sprites/player.png",
-      "size": "39x48",
-      "source": "art/raw/player_master.jpg（開發者以圖片 AI 生成）"
+      "id": "characters",
+      "files": "public/assets/sprites/player.png, public/assets/enemies/*.png",
+      "count": 4,
+      "source": "開發者以圖片 AI 生成，AI 去背縮小"
+    },
+    {
+      "id": "bosses",
+      "files": "public/assets/bosses/boss.png, boss1~7.png",
+      "count": 8,
+      "source": "同上"
+    },
+    {
+      "id": "grounds",
+      "files": "public/assets/backgrounds/ground.png, ground2~8.png",
+      "count": 8,
+      "source": "同上，AI 做成無縫拼接"
+    },
+    {
+      "id": "props",
+      "files": "public/assets/sprites/props_0~3.png",
+      "count": 4,
+      "source": "同上，一張圖自動切成 4 個"
     },
     {
       "id": "vfx",
-      "files": "public/assets/vfx/*.png（10 張 pixelfx sprite sheet）",
+      "files": "public/assets/vfx/*.png",
+      "count": 10,
       "source": "pixelfx 重新配色匯出"
     },
     {
       "id": "stages",
-      "file": "config/stages.json",
-      "note": "8 關設定，已用機器人測試第 1、2、4、5、7、8 關"
+      "file": "config/stages.json"
     }
   ],
   "blockers": [
     "本機無圖片生成路線（無 API Key、無 Codex CLI）；已由開發者確認改為：AI 給提示詞、開發者生成圖片"
   ],
-  "deferredTasks": [
-    "PLAYTEST.md（最終測試後建立）",
-    "GitHub Pages 發布"
-  ],
+  "deferredTasks": [],
   "status": "awaiting_approval",
   "prototypeTests": {
     "date": "2026-11-30",
@@ -104,5 +121,9 @@
       "真人即時手感與難度",
       "實際 FPS（背景分頁被節流）"
     ]
+  },
+  "submission": {
+    "game": "https://ponycatcat.github.io/scu-ai-gamedev-survivor/",
+    "repo": "https://github.com/ponycatcat/scu-ai-gamedev-survivor"
   }
 }

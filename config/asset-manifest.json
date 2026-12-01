@@ -18,6 +18,328 @@
       "scene": "Game/Title",
       "status": "done",
       "source": "art/raw/player_master.jpg"
+    },
+    {
+      "key": "ghoul",
+      "path": "assets/enemies/ghoul.png",
+      "category": "enemy",
+      "size": [
+        36,
+        40
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/ghoul.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "bat",
+      "path": "assets/enemies/bat.png",
+      "category": "enemy",
+      "size": [
+        60,
+        26
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/bat.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "archer",
+      "path": "assets/enemies/archer.png",
+      "category": "enemy",
+      "size": [
+        41,
+        44
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/archer.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss",
+      "path": "assets/bosses/boss.png",
+      "category": "boss",
+      "size": [
+        219,
+        144
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss1",
+      "path": "assets/bosses/boss1.png",
+      "category": "boss",
+      "size": [
+        105,
+        96
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss1.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss2",
+      "path": "assets/bosses/boss2.png",
+      "category": "boss",
+      "size": [
+        142,
+        76
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss2.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss3",
+      "path": "assets/bosses/boss3.png",
+      "category": "boss",
+      "size": [
+        158,
+        104
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss3.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss4",
+      "path": "assets/bosses/boss4.png",
+      "category": "boss",
+      "size": [
+        57,
+        104
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss4.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss5",
+      "path": "assets/bosses/boss5.png",
+      "category": "boss",
+      "size": [
+        177,
+        112
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss5.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss6",
+      "path": "assets/bosses/boss6.png",
+      "category": "boss",
+      "size": [
+        178,
+        120
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss6.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "boss7",
+      "path": "assets/bosses/boss7.png",
+      "category": "boss",
+      "size": [
+        88,
+        104
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game",
+      "status": "done",
+      "source": "art/raw/boss7.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground",
+      "path": "assets/backgrounds/ground.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground2",
+      "path": "assets/backgrounds/ground2.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground2.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground3",
+      "path": "assets/backgrounds/ground3.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground3.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground4",
+      "path": "assets/backgrounds/ground4.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground4.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground5",
+      "path": "assets/backgrounds/ground5.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground5.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground6",
+      "path": "assets/backgrounds/ground6.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground6.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground7",
+      "path": "assets/backgrounds/ground7.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground7.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "ground8",
+      "path": "assets/backgrounds/ground8.png",
+      "category": "background",
+      "size": [
+        256,
+        256
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title/StageSelect/Result",
+      "status": "done",
+      "source": "art/raw/ground8.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "tomb",
+      "path": "assets/sprites/props_0.png",
+      "category": "prop",
+      "size": [
+        29,
+        36
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title",
+      "status": "done",
+      "source": "art/raw/props.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "tomb2",
+      "path": "assets/sprites/props_1.png",
+      "category": "prop",
+      "size": [
+        29,
+        36
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title",
+      "status": "done",
+      "source": "art/raw/props.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "cross",
+      "path": "assets/sprites/props_2.png",
+      "category": "prop",
+      "size": [
+        24,
+        36
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title",
+      "status": "done",
+      "source": "art/raw/props.jpg（開發者以圖片 AI 生成，AI 處理）"
+    },
+    {
+      "key": "deadtree",
+      "path": "assets/sprites/props_3.png",
+      "category": "prop",
+      "size": [
+        51,
+        72
+      ],
+      "display": "1:1",
+      "loader": "image",
+      "scene": "Game/Title",
+      "status": "done",
+      "source": "art/raw/props.jpg（開發者以圖片 AI 生成，AI 處理）"
     }
   ],
   "sheets": [
