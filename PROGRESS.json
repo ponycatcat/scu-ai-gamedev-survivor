@@ -1,8 +1,8 @@
 {
   "gameType": "倖存者類型 (Survivors-like)",
   "initialScope": "標準版：約 5 分鐘一局，自動攻擊、3 種敵人、撿經驗升級（三選一強化）、第 5 分鐘出 Boss，擊敗 Boss 即勝利；死亡失敗、可重新開始",
-  "currentStep": "STEP 13",
-  "currentQuestion": "STEP 13：等待開發者實際試玩並回饋",
+  "currentStep": "done",
+  "currentQuestion": null,
   "completedSteps": [
     "STEP 00",
     "STEP 01",
@@ -16,7 +16,8 @@
     "STEP 09",
     "STEP 10",
     "STEP 11",
-    "STEP 12"
+    "STEP 12",
+    "STEP 13"
   ],
   "answers": {
     "STEP00.gameType": "倖存者類型",
@@ -40,11 +41,10 @@
     "STEP07.concept": "開發者確認概念圖與法師 master",
     "STEP09.vfx": "開發者確認",
     "STEP11.difficulty": "平衡、有挑戰",
-    "CHANGE.stages": "改為 8 關＋關卡選擇；每關新 Boss 圖、每關新地面圖（開發者 2026-11-30 確認）"
+    "CHANGE.stages": "改為 8 關＋關卡選擇；每關新 Boss 圖、每關新地面圖（開發者 2026-11-30 確認）",
+    "STEP13.feedback": "Feels good（感覺不錯）"
   },
-  "pendingApprovals": [
-    "開發者最終試玩"
-  ],
+  "pendingApprovals": [],
   "approvedDocuments": [
     "AGENTS.md §12",
     "ART_BIBLE.md",
@@ -53,6 +53,8 @@
     "GDD.md",
     "GDD.md v2",
     "IMAGE_GENERATION.md",
+    "PLAYTEST.md",
+    "README.md",
     "SKILLS_REGISTRY.md",
     "VFX_DESIGN.md",
     "WORKFLOW.md"
@@ -97,7 +99,7 @@
     "本機無圖片生成路線（無 API Key、無 Codex CLI）；已由開發者確認改為：AI 給提示詞、開發者生成圖片"
   ],
   "deferredTasks": [],
-  "status": "awaiting_approval",
+  "status": "completed_with_limitations",
   "prototypeTests": {
     "date": "2026-11-30",
     "method": "瀏覽器內以 JS 逐格驅動遊戲迴圈（瀏覽器窗格在背景，無法即時遊玩）",
@@ -125,5 +127,11 @@
   "submission": {
     "game": "https://ponycatcat.github.io/scu-ai-gamedev-survivor/",
     "repo": "https://github.com/ponycatcat/scu-ai-gamedev-survivor"
-  }
+  },
+  "knownLimitations": [
+    "AI 端無法即時遊玩，實際 FPS 未由 AI 量測（開發者已實際遊玩）",
+    "角色只有單張定格圖，動作由程式表現",
+    "僅支援桌面鍵盤滑鼠",
+    "進度存在瀏覽器 localStorage"
+  ]
 }
